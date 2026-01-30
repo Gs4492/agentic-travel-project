@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+python-dotenv
+duckduckgo-search
+requests
+langgraph
+langchain-openai

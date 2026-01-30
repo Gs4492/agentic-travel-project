@@ -1,0 +1,12 @@
+pip install crewai crewai-tools python-dotenv langchain-nvidia-ai-endpoints
+
+
+Explanation of packages:
+
+crewai              → the main framework we'll use first (role-based multi-agent crews)
+crewai-tools        → gives ready-made tools (e.g. web search, file read/write, scrape website)
+python-dotenv       → safely loads your API key from .env file
+langchain-nvidia-ai-endpoints → connects CrewAI to NVIDIA's cloud API (OpenAI-style client)
+
+
+

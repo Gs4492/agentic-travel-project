@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Agentic Travel Planner • Your Journey Begins</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="static/css/style.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Agentic Travel Planner</h1>
+            <div class="tagline">Let AI craft your perfect journey 🌴✈️</div>
+        </header>
+
+        <div class="card">
+            <div class="form-group">
+                <label for="destination">Where are you dreaming of going?</label>
+                <input id="destination" placeholder="e.g. Srinagar, Paris, Maldives..." autocomplete="off" />
+            </div>
+
+            <div class="form-group">
+                <label for="start">Start Date</label>
+                <input type="date" id="start" />
+            </div>
+
+            <div class="form-group">
+                <label for="end">End Date</label>
+                <input type="date" id="end" />
+            </div>
+
+            <button id="plan-btn">Create My Dream Trip</button>
+        </div>
+
+        <div id="output-container">
+            <div id="weather-box"></div>
+            <div id="output"></div>
+        </div>
+
+    </div>
+
+    <script src="static/js/app.js"></script>
+</body>
+
+</html>
